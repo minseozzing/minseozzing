@@ -8,6 +8,7 @@
 
 | Project | Description | Stack | 시연 | Link |
 |---|---|---|---|---|
+| 🔐 **IDS-QC** | IDS 탐지 룰 품질 검증 | Suricata · Ubuntu · Wireshark | - | [Repo](https://github.com/minseozzing/IDS-QC) |
 | 🌐 **AIG** | AI 에이전트 학습 플랫폼 | Next.js · TypeScript · Monaco | [![시연](https://img.shields.io/badge/%EC%8B%9C%EC%97%B0-%E2%96%B6-2ea44f?style=for-the-badge)](https://aig.pyan.kr/) | [Repo](https://github.com/SSAFY14-D103/AIG) · [상세](./projects/AIG.md) |
 | ✈️ **다행** | YouTube 기반 AI 여행지 추천 | React 19 · TanStack · Zustand | [![시연](https://img.shields.io/badge/%EC%8B%9C%EC%97%B0-%E2%96%B6-2ea44f?style=for-the-badge)](https://youtube-data-based-travel-recommendation.pages.dev/) | [Repo](https://github.com/minseozzing/YouTube-Data-based-Travel-Recommendation) · [상세](./projects/Dahaeng.md) |
 | 🛒 **카터가든** | 자율주행 쇼핑카트 & 웹 관제 | Vue.js · Flask · ROS2 · YOLOv8 | [![시연](https://img.shields.io/badge/%EC%8B%9C%EC%97%B0-%E2%96%B6-2ea44f?style=for-the-badge)](https://self-driving-shopping-cart.pages.dev/) | [Repo](https://github.com/minseozzing/Self-Driving-Shopping-Cart) · [상세](./projects/CarterGarden.md) |
